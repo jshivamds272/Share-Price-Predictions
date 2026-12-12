@@ -132,7 +132,3 @@ For consistent experiments:
 ## Contributing
 
 Contributions are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
